@@ -1,0 +1,227 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog De Sandy</title>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+    <style>
+
+        body{
+            background-color: #f4f4f4;
+        }
+
+        header{
+            background-color: rgb(0, 0, 0);
+            color: rgb(255, 255, 255);
+            padding: 20px;
+            text-align: center;
+            font-family: "Courier New";
+        }
+
+        .card{
+            background-color: bisque;
+            color: rgb(2, 2, 2);
+            text-align: center;
+            font-family: "Courier New";
+            border-radius: 15px;
+            transition: 0.3s;
+            border: none;
+        }
+
+        .card:hover{
+            transform: scale(1.03);
+        }
+
+        .card img{
+            height: 220px;
+            object-fit: contain;
+            padding: 10px;
+        }
+
+        .sidebar{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        footer{
+            background-color: #212529;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>El Impresionante Mundo del Saxofón</h1>
+        <p>"Un espacio para conocer un poco más sobre este hermoso e increible instrumento.¡Que comience la aventura!"</p>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark"
+    style="background-color: rgb(228, 47, 47);">
+
+        <div class="container">
+            <a class="navbar-brand" href="#">Inicio</a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link text-white" href="#">Saxofón</a>
+                <a class="nav-link text-white" href="#">Datos curiosos</a>
+                <a class="nav-link text-white" href="#">Contacto</a>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-9">
+
+                <div class="card mb-4 shadow">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Adolphe_Sax.jpg"class="card-img-top" alt="imagen">
+                    <div class="card-body">
+                        <h2 class="card-title"> Historia del Saxofón</h2>
+                        <p class="card-text">
+                            El saxofón nació en la década de 1840, en París.
+                            Su nombre se debe a que su inventor fue Adolphe Sax,
+                            un fabricante de instrumentos, flautista y clarinetista
+                            de Bélgica. Mientras trabajaba en el taller de su padre,
+                            Sax empezó a desarrollar un instrumento musical.
+                            El instrumento más cercano al saxofón es el clarinete,
+                            incluso en el sistema que utiliza para generar su sonido
+                            es igual.
+                        </p>
+
+                    </div>
+
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Saxofón Alto </h5>
+                                <img src="https://saxshop.com/cdn/shop/files/bettersax-session-alto-saxophone-matt-dark-gold-6464274_460x.jpg?v=1761616046.jpg"class="card-img-top" alt="imagen">
+                                <p class="card-text">
+                                    El saxofón alto es un instrumento de viento-madera,
+                                    afinado en Mib e inventado por Adolphe Sax en la
+                                    década de 1840. Es el más popular y común
+                                    fundamental en jazz, bandas y música clásica.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Saxofón Tenor</h5>
+                                <img src="https://www.musicalesdoris.com/cdn/shop/products/c70575e5632a_bbb070f9-ebb8-4efb-a172-f663a175bab3_1280x.jpg?v=1617822406.jpg"class="card-img-top" alt="imagen">
+                                <p class="card-text">
+                                    Viento-madera afinado en Sib,
+                                    caracterizado por su tamaño mediano,
+                                    cuello curvado y un sonido grave,
+                                    cálido y potente. Es fundamental en
+                                    el jazz, blues y rock, siendo el
+                                    segundo más utilizado después del alto.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body">
+                                <h5 class="card-title">Saxofón Baritono </h5>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Amati_Bariton_Saxophon.jpg"
+                                class="card-img-top" alt="imagen">
+                                <p class="card-text">
+                                    Es el que tiene un registro más grave
+                                    dentro de los saxofones más comunes,
+                                    puesto los bajo, contrabajo y
+                                    subcontrabajo son rara vez utilizados.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card shadow h-100">
+                            <div class="card-body">
+                                <h5 class="card-title"> Saxofón Soprano</h5>
+                                <img src="https://jeanpaulusa.com/cdn/shop/files/ss-860_top-01.jpg?v=1749245256&width=1080.jpg"class="card-img-top" alt="imagen">
+                                <p class="card-text">
+                                    Afinado en la nota Si bemol (Bb).
+                                    Se utiliza principalmente en el jazz,
+                                    la música clásica contemporánea,
+                                    bandas sinfónicas y en el cuarteto
+                                    de saxofones tradicional.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-3">
+                <div class="sidebar shadow">
+                    <h3>Marcas</h3>
+                    <ul class="list-group">
+                        <li class="list-group-item">Yamaha</li>
+                        <li class="list-group-item">Selmer Paris</li>
+                        <li class="list-group-item">Yanagisawa</li>
+                        <li class="list-group-item">Jupiter</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+   
+    <div class="row">
+    <div class="col-md-9">
+
+                <div class="card mb-4 shadow">
+                     <h2 class="card-title">El saxofón más GRANDE del mundo</h2>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/75/Full-size_Subcontrabass_Saxophone.jpg"class="card-img-top" alt="imagen">
+                        <p>El saxofón subcontrabajo es el miembro más grande de esta familia. Sus inicios fueron en el siglo XXI,gracias a Luthiers y Benedikt quienes constuyeron los primeros modelos.Esta afinado en Sib. Mide más de 3 metros.</p>
+                    </div>
+
+    <footer class="bg-dark text-white tex-center p-3 mt-4">
+        <h4>Mi Blog SANDY</h4>
+        <p>Noticias y articulos sobre saxofones y historias</p> 
+    </footer>
+
+
+</body>
+</html>
+
